@@ -3,9 +3,9 @@
   "private": true,
   "version": "0.0.1",
   "type": "module",
-  "description": "Language learning demo powered by Chrome built-in AI (Gemini Nano). Runs entirely in the browser.",
+  "description": "Language learning demo powered by Chrome built-in AI (Gemini Nano). AI generation runs entirely in the browser with no backend server.",
   "engines": {
-    "node": ">=20.12"
+    "node": ">=26"
   },
   "scripts": {
     "dev": "vite",
@@ -22,10 +22,10 @@
   "devDependencies": {
     "@biomejs/biome": "2.6.10",
     "@types/dom-chromium-ai": "0.0.18",
-    "@types/node": "24.19.4",
-    "typescript": "5.9.3",
-    "vite": "6.4.6",
-    "vitest": "3.2.7"
+    "@types/node": "26.6.11",
+    "typescript": "7.0.2",
+    "vite": "8.4.1",
+    "vitest": "5.1.2"
   },
   "license": "MIT"
 }

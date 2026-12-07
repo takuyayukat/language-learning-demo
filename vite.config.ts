@@ -1,7 +1,8 @@
 import { readFileSync } from 'node:fs';
 import { loadEnv } from 'vite';
 import { defineConfig } from 'vitest/config';
-import { htmlHeadPlugin, normalizeBase, parseOriginTrialTokens } from './build/html-plugin';
+// Explicit .ts extension: required by Vite's native config loader (planned default).
+import { htmlHeadPlugin, normalizeBase, parseOriginTrialTokens } from './build/html-plugin.ts';
 
 const pkg = JSON.parse(readFileSync(new URL('./package.json', import.meta.url), 'utf8')) as {
   version: string;

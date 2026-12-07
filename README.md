@@ -1,10 +1,10 @@
 # language-learning-demo
 
-A language learning demo that generates example sentences with **Chrome built-in AI (Gemini Nano, Prompt API)** and checks your pronunciation with speech recognition. Everything runs in your browser; there is no server.
+A language learning demo that generates example sentences with **Chrome built-in AI (Gemini Nano, Prompt API)** and checks your pronunciation with speech recognition. AI generation runs entirely in your browser with no backend server (speech recognition uses on-device mode when available, or the browser's speech service with your consent).
 
 > Status: pre-development. Only a placeholder top page is available for now.
 
-Chrome 内蔵 AI（Gemini Nano / Prompt API）で例文を作り、音声認識で発音をチェックする語学学習のデモです。処理はすべてブラウザ内で行い、サーバーはありません。現在は準備中で、トップページのみ公開しています。
+Chrome 内蔵 AI（Gemini Nano / Prompt API）で例文を作り、音声認識で発音をチェックする語学学習のデモです。自前のバックエンドサーバーはなく、AI 生成はすべてブラウザ内で行います（音声認識は端末内認識を優先し、非対応環境では同意のうえでブラウザの音声認識サービスを利用します）。現在は準備中で、トップページのみ公開しています。
 
 ## Requirements / 動作環境
 
@@ -23,7 +23,7 @@ npm run build      # dist/
 npm run preview    # serve dist/
 ```
 
-Node.js 24 LTS is used in CI and recommended locally.
+Node.js 26 LTS is used in CI and recommended locally.
 
 ### Build settings / ビルド設定
 
